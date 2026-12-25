@@ -1,4 +1,4 @@
-# Fly Around the World
+# Fly
 17 flights across 2025 and 2026. Download the Reel from Releases.
 
 Rebuild on Linux with Python 3, g++, unzip and FFmpeg.
