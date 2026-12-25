@@ -1,5 +1,5 @@
 # Fly
-17 flights across 2025 and 2026. Download the Reel from Releases.
+17 flights across 2025 and 2026. [Download the Reel](https://github.com/mostafamos/Fly/raw/refs/heads/main/Fly.mp4)
 
 Rebuild on Linux with Python 3, g++, unzip and FFmpeg.
 
